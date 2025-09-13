@@ -5,6 +5,7 @@ int main() {
     double num1, num2;
     char op;
 
+    cout << "Simple Calculator\n";
     cout << "Enter first number: ";
     cin >> num1;
 
@@ -14,7 +15,7 @@ int main() {
     cout << "Enter second number: ";
     cin >> num2;
 
-    switch(op) {
+    switch (op) {
         case '+':
             cout << "Result: " << num1 + num2 << endl;
             break;
@@ -25,13 +26,13 @@ int main() {
             cout << "Result: " << num1 * num2 << endl;
             break;
         case '/':
-            if(num2 != 0)
+            if (num2 != 0)
                 cout << "Result: " << num1 / num2 << endl;
             else
-                cout << "Error: Division by zero is not allowed." << endl;
+                cout << "Error: Division by zero!" << endl;
             break;
         default:
-            cout << "Error: Invalid operator." << endl;
+            cout << "Error: Invalid operator!" << endl;
     }
 
     return 0;
